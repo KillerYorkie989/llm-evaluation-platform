@@ -1,0 +1,1756 @@
+{
+  "dataset_id": "original-dev",
+  "version": "1.0.0",
+  "split": "dev",
+  "description": "Original development set. Use for prompt and config iteration.",
+  "cases": [
+    {
+      "case_id": "math-001",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A store receives 4 boxes of apples per day, and each box holds 3 apples. How many apples arrive over 6 days?",
+      "expected_answer": "72",
+      "evaluation_method": "numeric",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-002",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A train travels 40 km per hour for 2 hours, then 33 km per hour for 4 hours. What is the total distance in km?",
+      "expected_answer": "212",
+      "evaluation_method": "numeric",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-003",
+      "category": "mathematical_reasoning",
+      "input_prompt": "What is 6 percent of 700?",
+      "expected_answer": "42",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-005",
+      "category": "mathematical_reasoning",
+      "input_prompt": "Solve for x: 2x + -7 = -11.",
+      "expected_answer": "-2",
+      "evaluation_method": "numeric",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-006",
+      "category": "mathematical_reasoning",
+      "input_prompt": "What is the average of 42, 42, 42, and 42?",
+      "expected_answer": "42",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-007",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A store receives 7 boxes of apples per day, and each box holds 8 apples. How many apples arrive over 6 days?",
+      "expected_answer": "336",
+      "evaluation_method": "numeric",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-009",
+      "category": "mathematical_reasoning",
+      "input_prompt": "What is 14 percent of 300?",
+      "expected_answer": "42",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-010",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A rectangle has length 15 cm and width 14 cm. What is its perimeter in cm?",
+      "expected_answer": "58",
+      "evaluation_method": "numeric",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-011",
+      "category": "mathematical_reasoning",
+      "input_prompt": "Solve for x: 7x + -5 = 100.",
+      "expected_answer": "15",
+      "evaluation_method": "numeric",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-013",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A store receives 13 boxes of apples per day, and each box holds 9 apples. How many apples arrive over 2 days?",
+      "expected_answer": "234",
+      "evaluation_method": "numeric",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-014",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A train travels 69 km per hour for 2 hours, then 68 km per hour for 4 hours. What is the total distance in km?",
+      "expected_answer": "410",
+      "evaluation_method": "numeric",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-015",
+      "category": "mathematical_reasoning",
+      "input_prompt": "What is 32 percent of 200?",
+      "expected_answer": "64",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-017",
+      "category": "mathematical_reasoning",
+      "input_prompt": "Solve for x: 8x + -5 = 99.",
+      "expected_answer": "13",
+      "evaluation_method": "numeric",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-018",
+      "category": "mathematical_reasoning",
+      "input_prompt": "What is the average of 41, 41, 41, and 41?",
+      "expected_answer": "41",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-019",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A store receives 6 boxes of apples per day, and each box holds 8 apples. How many apples arrive over 2 days?",
+      "expected_answer": "96",
+      "evaluation_method": "numeric",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-021",
+      "category": "mathematical_reasoning",
+      "input_prompt": "What is 18 percent of 2400?",
+      "expected_answer": "432",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-022",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A rectangle has length 19 cm and width 27 cm. What is its perimeter in cm?",
+      "expected_answer": "92",
+      "evaluation_method": "numeric",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-023",
+      "category": "mathematical_reasoning",
+      "input_prompt": "Solve for x: 4x + 5 = 81.",
+      "expected_answer": "19",
+      "evaluation_method": "numeric",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-025",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A store receives 5 boxes of apples per day, and each box holds 11 apples. How many apples arrive over 8 days?",
+      "expected_answer": "440",
+      "evaluation_method": "numeric",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-026",
+      "category": "mathematical_reasoning",
+      "input_prompt": "A train travels 46 km per hour for 4 hours, then 48 km per hour for 1 hours. What is the total distance in km?",
+      "expected_answer": "232",
+      "evaluation_method": "numeric",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-027",
+      "category": "mathematical_reasoning",
+      "input_prompt": "What is 35 percent of 300?",
+      "expected_answer": "105",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-029",
+      "category": "mathematical_reasoning",
+      "input_prompt": "Solve for x: 8x + -1 = 39.",
+      "expected_answer": "5",
+      "evaluation_method": "numeric",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "math-030",
+      "category": "mathematical_reasoning",
+      "input_prompt": "What is the average of 57, 57, 57, and 57?",
+      "expected_answer": "57",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-001",
+      "category": "logical_reasoning",
+      "input_prompt": "Jonah is taller than Farid. Bob is taller than Jonah. Who is the tallest?",
+      "expected_answer": "Bob",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-002",
+      "category": "logical_reasoning",
+      "input_prompt": "Grace is taller than Hiro. Carol is taller than Dev. Dev is taller than Grace. Who is the shortest?",
+      "expected_answer": "Hiro",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-003",
+      "category": "logical_reasoning",
+      "input_prompt": "Erin is taller than Carol. Carol is taller than Alice. Alice is taller than Jonah. Jonah is taller than Hiro. Who is the tallest?",
+      "expected_answer": "Erin",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-005",
+      "category": "logical_reasoning",
+      "input_prompt": "Ines is taller than Dev. Dev is taller than Carol. Carol is taller than Hiro. Who is the tallest?",
+      "expected_answer": "Ines",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-006",
+      "category": "logical_reasoning",
+      "input_prompt": "Carol is taller than Grace. Alice is taller than Farid. Ines is taller than Alice. Grace is taller than Ines. Who is the shortest?",
+      "expected_answer": "Farid",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-007",
+      "category": "logical_reasoning",
+      "input_prompt": "Erin is taller than Hiro. Hiro is taller than Bob. Who is the tallest?",
+      "expected_answer": "Erin",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-009",
+      "category": "logical_reasoning",
+      "input_prompt": "Hiro is taller than Alice. Jonah is taller than Hiro. Grace is taller than Jonah. Alice is taller than Dev. Who is the tallest?",
+      "expected_answer": "Grace",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-010",
+      "category": "logical_reasoning",
+      "input_prompt": "Jonah is taller than Alice. Hiro is taller than Jonah. Who is the shortest?",
+      "expected_answer": "Alice",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-011",
+      "category": "logical_reasoning",
+      "input_prompt": "Bob is taller than Jonah. Hiro is taller than Erin. Erin is taller than Bob. Who is the tallest?",
+      "expected_answer": "Hiro",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-013",
+      "category": "logical_reasoning",
+      "input_prompt": "Farid is taller than Carol. Hiro is taller than Farid. Who is the tallest?",
+      "expected_answer": "Hiro",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-014",
+      "category": "logical_reasoning",
+      "input_prompt": "Grace is taller than Farid. Farid is taller than Jonah. Bob is taller than Grace. Who is the shortest?",
+      "expected_answer": "Jonah",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-015",
+      "category": "logical_reasoning",
+      "input_prompt": "Whales are mammals. All mammals are animals. Is every whale an animal? Answer yes or no.",
+      "expected_answer": "yes",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-017",
+      "category": "logical_reasoning",
+      "input_prompt": "Every square is a rectangle. ABCD is a square. Is ABCD a rectangle? Answer yes or no.",
+      "expected_answer": "yes",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-018",
+      "category": "logical_reasoning",
+      "input_prompt": "All metals are elements. Copper is a metal. Is copper an element? Answer yes or no.",
+      "expected_answer": "yes",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "logic-019",
+      "category": "logical_reasoning",
+      "input_prompt": "All triangles have three sides. Shape T is a triangle. Does shape T have three sides? Answer yes or no.",
+      "expected_answer": "yes",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-001",
+      "category": "factual_qa",
+      "input_prompt": "What is the chemical symbol for gold?",
+      "expected_answer": "Au",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-002",
+      "category": "factual_qa",
+      "input_prompt": "Which planet is closest to the Sun?",
+      "expected_answer": "Mercury",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-003",
+      "category": "factual_qa",
+      "input_prompt": "In which year did World War II end?",
+      "expected_answer": "1945",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-005",
+      "category": "factual_qa",
+      "input_prompt": "Which gas do plants absorb from the air for photosynthesis?",
+      "expected_answer": "carbon dioxide",
+      "evaluation_method": "token_f1",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-006",
+      "category": "factual_qa",
+      "input_prompt": "How many bones are in the typical adult human body?",
+      "expected_answer": "206",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-007",
+      "category": "factual_qa",
+      "input_prompt": "What is the largest ocean on Earth?",
+      "expected_answer": "Pacific Ocean",
+      "evaluation_method": "token_f1",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-009",
+      "category": "factual_qa",
+      "input_prompt": "At sea level, what is the boiling point of water in degrees Celsius?",
+      "expected_answer": "100",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-010",
+      "category": "factual_qa",
+      "input_prompt": "Which organelle is known as the powerhouse of the cell?",
+      "expected_answer": "mitochondria",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-011",
+      "category": "factual_qa",
+      "input_prompt": "Which chemical element has atomic number 1?",
+      "expected_answer": "hydrogen",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-013",
+      "category": "factual_qa",
+      "input_prompt": "What is the square root of 144?",
+      "expected_answer": "12",
+      "evaluation_method": "numeric",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-014",
+      "category": "factual_qa",
+      "input_prompt": "Which organ pumps blood through the human body?",
+      "expected_answer": "heart",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-015",
+      "category": "factual_qa",
+      "input_prompt": "What is the hardest natural mineral on the Mohs scale?",
+      "expected_answer": "diamond",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-017",
+      "category": "factual_qa",
+      "input_prompt": "Who painted the Mona Lisa?",
+      "expected_answer": "Leonardo da Vinci",
+      "evaluation_method": "token_f1",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-018",
+      "category": "factual_qa",
+      "input_prompt": "How many continents are counted in the seven-continent model?",
+      "expected_answer": "7",
+      "evaluation_method": "numeric",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "factual-019",
+      "category": "factual_qa",
+      "input_prompt": "What is the longest river in Africa?",
+      "expected_answer": "Nile",
+      "evaluation_method": "normalized_exact_match",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "instr-001",
+      "category": "instruction_following",
+      "input_prompt": "Explain why the sky is blue. Answer in at most 25 words.",
+      "expected_answer": "Sunlight scatters off air molecules, and shorter blue wavelengths scatter far more than red, so the sky looks blue.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "max_words",
+          "value": 25
+        }
+      ]
+    },
+    {
+      "case_id": "instr-002",
+      "category": "instruction_following",
+      "input_prompt": "Write a two-sentence summary of what a CPU does. Use exactly 2 sentences.",
+      "expected_answer": "A CPU executes program instructions by performing arithmetic, logic, and control operations. It coordinates data movement between memory and other hardware components.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "sentence_count",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "case_id": "instr-003",
+      "category": "instruction_following",
+      "input_prompt": "List three primary colors as a bullet list using '- ' bullets and nothing else.",
+      "expected_answer": "- Red\n- Blue\n- Yellow",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "bullet_count",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "case_id": "instr-005",
+      "category": "instruction_following",
+      "input_prompt": "Respond in all uppercase: what is the capital of France?",
+      "expected_answer": "THE CAPITAL OF FRANCE IS PARIS.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "all_uppercase"
+        }
+      ]
+    },
+    {
+      "case_id": "instr-006",
+      "category": "instruction_following",
+      "input_prompt": "Start your answer with 'Verdict:' and state whether 7 is a prime number.",
+      "expected_answer": "Verdict: Yes, 7 is a prime number because its only divisors are 1 and 7.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "starts_with",
+          "value": "Verdict:"
+        }
+      ]
+    },
+    {
+      "case_id": "instr-007",
+      "category": "instruction_following",
+      "input_prompt": "Explain what a prime number is. End your answer with the phrase 'Hope this helps.'",
+      "expected_answer": "A prime number is a whole number greater than one whose only divisors are one and itself. Hope this helps.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "ends_with",
+          "value": "Hope this helps."
+        }
+      ]
+    },
+    {
+      "case_id": "instr-009",
+      "category": "instruction_following",
+      "input_prompt": "Give two reasons to exercise. Include the word 'heart' and do not include the word 'expensive'.",
+      "expected_answer": "Exercise strengthens the heart and improves mood. It also helps maintain a healthy weight and good sleep.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "must_include",
+          "value": [
+            "heart"
+          ]
+        },
+        {
+          "type": "must_not_include",
+          "value": [
+            "expensive"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "instr-010",
+      "category": "instruction_following",
+      "input_prompt": "Write one line, with no commas, that names a fruit. Use at least 3 words.",
+      "expected_answer": "The ripe mango tastes sweet.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "no_commas"
+        },
+        {
+          "type": "min_words",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "case_id": "instr-011",
+      "category": "instruction_following",
+      "input_prompt": "Write at least 30 words about the ocean.",
+      "expected_answer": "The ocean covers most of Earth's surface and holds the vast majority of its water. Its currents distribute heat around the planet, shaping weather and supporting an enormous variety of marine life from tiny plankton to giant whales. Humans depend on it for food, climate regulation, and transport.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "min_words",
+          "value": 30
+        }
+      ]
+    },
+    {
+      "case_id": "instr-013",
+      "category": "instruction_following",
+      "input_prompt": "Reply in lowercase only: name a programming language known for readability.",
+      "expected_answer": "python is often praised for its readability.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "all_lowercase"
+        }
+      ]
+    },
+    {
+      "case_id": "instr-014",
+      "category": "instruction_following",
+      "input_prompt": "Give a one-sentence definition of gravity of at most 20 words that ends with a period.",
+      "expected_answer": "Gravity is the attractive force that pulls objects with mass toward one another.",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "max_words",
+          "value": 20
+        },
+        {
+          "type": "ends_with",
+          "value": "."
+        }
+      ]
+    },
+    {
+      "case_id": "instr-015",
+      "category": "instruction_following",
+      "input_prompt": "Produce a bullet list of exactly 4 fruits with no commas anywhere.",
+      "expected_answer": "- Apple\n- Banana\n- Cherry\n- Mango",
+      "evaluation_method": "instruction_constraints",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "constraints": [
+        {
+          "type": "bullet_count",
+          "value": 4
+        },
+        {
+          "type": "no_commas"
+        }
+      ]
+    },
+    {
+      "case_id": "json-001",
+      "category": "structured_json",
+      "input_prompt": "Extract the person's name, age and city from the text below. Return only JSON with keys name (string), age (integer) and city (string).\n\nText: 'Kwame Mensah is 70 years old and lives in Toronto.'",
+      "expected_answer": "{\"age\": 70, \"city\": \"Toronto\", \"name\": \"Kwame Mensah\"}",
+      "evaluation_method": "json_schema",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "age",
+          "city"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "age": {
+            "type": "integer"
+          },
+          "city": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-002",
+      "category": "structured_json",
+      "input_prompt": "Extract item (string), quantity (integer) and unit_price (number) from the text. Return only JSON.\n\nText: 'Order: 6 x lamp at 32.1 dollars each.'",
+      "expected_answer": "{\"item\": \"lamp\", \"quantity\": 6, \"unit_price\": 32.1}",
+      "evaluation_method": "json_schema",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "item",
+          "quantity",
+          "unit_price"
+        ],
+        "properties": {
+          "item": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer"
+          },
+          "unit_price": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-003",
+      "category": "structured_json",
+      "input_prompt": "Return only JSON with keys day (string) and is_weekend (boolean) for the day Wednesday.",
+      "expected_answer": "{\"day\": \"Wednesday\", \"is_weekend\": false}",
+      "evaluation_method": "json_schema",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "day",
+          "is_weekend"
+        ],
+        "properties": {
+          "day": {
+            "type": "string"
+          },
+          "is_weekend": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-005",
+      "category": "structured_json",
+      "input_prompt": "Extract item (string), quantity (integer) and unit_price (number) from the text. Return only JSON.\n\nText: 'Order: 7 x bottle at 4.16 dollars each.'",
+      "expected_answer": "{\"item\": \"bottle\", \"quantity\": 7, \"unit_price\": 4.16}",
+      "evaluation_method": "json_schema",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "item",
+          "quantity",
+          "unit_price"
+        ],
+        "properties": {
+          "item": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer"
+          },
+          "unit_price": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-006",
+      "category": "structured_json",
+      "input_prompt": "Return only JSON with keys day (string) and is_weekend (boolean) for the day Monday.",
+      "expected_answer": "{\"day\": \"Monday\", \"is_weekend\": false}",
+      "evaluation_method": "json_schema",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "day",
+          "is_weekend"
+        ],
+        "properties": {
+          "day": {
+            "type": "string"
+          },
+          "is_weekend": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-007",
+      "category": "structured_json",
+      "input_prompt": "Extract the person's name, age and city from the text below. Return only JSON with keys name (string), age (integer) and city (string).\n\nText: 'Tomas Berg is 75 years old and lives in Osaka.'",
+      "expected_answer": "{\"age\": 75, \"city\": \"Osaka\", \"name\": \"Tomas Berg\"}",
+      "evaluation_method": "json_schema",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "age",
+          "city"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "age": {
+            "type": "integer"
+          },
+          "city": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-009",
+      "category": "structured_json",
+      "input_prompt": "Return only JSON with keys day (string) and is_weekend (boolean) for the day Friday.",
+      "expected_answer": "{\"day\": \"Friday\", \"is_weekend\": false}",
+      "evaluation_method": "json_schema",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "day",
+          "is_weekend"
+        ],
+        "properties": {
+          "day": {
+            "type": "string"
+          },
+          "is_weekend": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-010",
+      "category": "structured_json",
+      "input_prompt": "Extract the person's name, age and city from the text below. Return only JSON with keys name (string), age (integer) and city (string).\n\nText: 'Yuki Tanaka is 71 years old and lives in Osaka.'",
+      "expected_answer": "{\"age\": 71, \"city\": \"Osaka\", \"name\": \"Yuki Tanaka\"}",
+      "evaluation_method": "json_schema",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "age",
+          "city"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "age": {
+            "type": "integer"
+          },
+          "city": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-011",
+      "category": "structured_json",
+      "input_prompt": "Extract item (string), quantity (integer) and unit_price (number) from the text. Return only JSON.\n\nText: 'Order: 11 x lamp at 37.13 dollars each.'",
+      "expected_answer": "{\"item\": \"lamp\", \"quantity\": 11, \"unit_price\": 37.13}",
+      "evaluation_method": "json_schema",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "item",
+          "quantity",
+          "unit_price"
+        ],
+        "properties": {
+          "item": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer"
+          },
+          "unit_price": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-013",
+      "category": "structured_json",
+      "input_prompt": "Extract the person's name, age and city from the text below. Return only JSON with keys name (string), age (integer) and city (string).\n\nText: 'Lucia Ferreira is 42 years old and lives in Lisbon.'",
+      "expected_answer": "{\"age\": 42, \"city\": \"Lisbon\", \"name\": \"Lucia Ferreira\"}",
+      "evaluation_method": "json_schema",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "name",
+          "age",
+          "city"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "age": {
+            "type": "integer"
+          },
+          "city": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-014",
+      "category": "structured_json",
+      "input_prompt": "Extract item (string), quantity (integer) and unit_price (number) from the text. Return only JSON.\n\nText: 'Order: 2 x candle at 14.72 dollars each.'",
+      "expected_answer": "{\"item\": \"candle\", \"quantity\": 2, \"unit_price\": 14.72}",
+      "evaluation_method": "json_schema",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "item",
+          "quantity",
+          "unit_price"
+        ],
+        "properties": {
+          "item": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer"
+          },
+          "unit_price": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "json-015",
+      "category": "structured_json",
+      "input_prompt": "Return only JSON with keys day (string) and is_weekend (boolean) for the day Saturday.",
+      "expected_answer": "{\"day\": \"Saturday\", \"is_weekend\": true}",
+      "evaluation_method": "json_schema",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "day",
+          "is_weekend"
+        ],
+        "properties": {
+          "day": {
+            "type": "string"
+          },
+          "is_weekend": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "case_id": "grounded-001",
+      "category": "grounded_qa",
+      "input_prompt": "What time does the library close on Saturdays?",
+      "expected_answer": "5:00 p.m.",
+      "reference_context": "The Hadley Library opens at 8:00 a.m. on weekdays and closes at 9:30 p.m. On Saturdays it opens at 10:00 a.m. and closes at 5:00 p.m. It is closed on Sundays.",
+      "evaluation_method": "token_f1",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-002",
+      "category": "grounded_qa",
+      "input_prompt": "What was the revised budget amount?",
+      "expected_answer": "5.1 million dollars",
+      "reference_context": "Project Orion's budget was approved in March 2021 at 4.2 million dollars. A revised budget of 5.1 million dollars was approved in August 2022.",
+      "evaluation_method": "token_f1",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-003",
+      "category": "grounded_qa",
+      "input_prompt": "What is the maximum depth of Lake Varenne?",
+      "expected_answer": "112 meters",
+      "reference_context": "Lake Varenne covers 58 square kilometers and has a maximum depth of 112 meters. It is fed mainly by two rivers.",
+      "evaluation_method": "token_f1",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-005",
+      "category": "grounded_qa",
+      "input_prompt": "How long did the new battery last?",
+      "expected_answer": "three weeks",
+      "reference_context": "Maya replaced the battery in her bicycle light on Monday. The new battery lasted three weeks before it died.",
+      "evaluation_method": "token_f1",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-006",
+      "category": "grounded_qa",
+      "input_prompt": "Through which route was traffic diverted?",
+      "expected_answer": "the north tunnel",
+      "reference_context": "The Ferrante bridge was closed for repairs from June 3 to July 20. Traffic was rerouted through the north tunnel during that period.",
+      "evaluation_method": "token_f1",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-007",
+      "category": "grounded_qa",
+      "input_prompt": "By how much did on-time deliveries increase?",
+      "expected_answer": "14 percent",
+      "reference_context": "Dr. Iyer's team recorded a 14 percent increase in on-time deliveries after switching to route planning software.",
+      "evaluation_method": "token_f1",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-009",
+      "category": "grounded_qa",
+      "input_prompt": "How many engineers work in the Toronto office?",
+      "expected_answer": "40",
+      "reference_context": "Orbital Labs has three offices: Lisbon, Toronto, and Osaka. The Toronto office employs 40 engineers.",
+      "evaluation_method": "token_f1",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-010",
+      "category": "grounded_qa",
+      "input_prompt": "What is the ticket price for the festival?",
+      "expected_answer": "The context does not say what the ticket price is.",
+      "reference_context": "The Varenne festival takes place every autumn in the old town square.",
+      "evaluation_method": "token_f1",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-011",
+      "category": "grounded_qa",
+      "input_prompt": "How many remote days per week are allowed?",
+      "expected_answer": "two days",
+      "reference_context": "Under the new policy, employees may work remotely up to two days per week with manager approval.",
+      "evaluation_method": "token_f1",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-013",
+      "category": "grounded_qa",
+      "input_prompt": "How many bags were sold in the second quarter?",
+      "expected_answer": "1,850 bags",
+      "reference_context": "Kestrel Coffee sold 1,200 bags in its first quarter and 1,850 bags in its second quarter.",
+      "evaluation_method": "token_f1",
+      "difficulty": "easy",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-014",
+      "category": "grounded_qa",
+      "input_prompt": "How long does the trail to the summit take?",
+      "expected_answer": "about five hours",
+      "reference_context": "Mount Teal is 2,430 meters tall. The trail to its summit is 9 kilometers long and takes about five hours.",
+      "evaluation_method": "token_f1",
+      "difficulty": "medium",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "case_id": "grounded-015",
+      "category": "grounded_qa",
+      "input_prompt": "Does the warranty cover accidental damage?",
+      "expected_answer": "No, the warranty does not cover accidental damage.",
+      "reference_context": "The warranty covers manufacturing defects for 24 months from the date of purchase, but not accidental damage.",
+      "evaluation_method": "token_f1",
+      "difficulty": "hard",
+      "split": "dev",
+      "provenance": {
+        "origin": "original",
+        "name": "LLM Eval Platform original set v1",
+        "license": "project-original",
+        "attribution": "Authored for this project. Not a standardized benchmark.",
+        "version": "1.0.0"
+      }
+    }
+  ]
+}

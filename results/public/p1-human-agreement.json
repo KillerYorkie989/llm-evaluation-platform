@@ -1,0 +1,244 @@
+{
+  "experiment_id": "ac655020-19b3-409e-9429-2585f129d76d",
+  "reviewed_responses": 12,
+  "criterion_observations": 60,
+  "reviewer_count": "1 (identity withheld)",
+  "unit_of_analysis_note": "60 criterion pairs come from 12 responses; they are not independent. Summaries are reported with response-level bootstrap intervals.",
+  "overall": {
+    "n": 60,
+    "human_mean": 4.816666666666666,
+    "judge_mean": 4.966666666666667,
+    "mean_signed_judge_minus_human": 0.15,
+    "mean_absolute_difference": 0.21666666666666667,
+    "exact_agreement": 0.9,
+    "within_one_point": 0.9166666666666666,
+    "human_distribution": {
+      "1": 1,
+      "3": 3,
+      "4": 1,
+      "5": 55
+    },
+    "judge_distribution": {
+      "3": 1,
+      "5": 59
+    },
+    "judge_share_at_5": 0.9833333333333333,
+    "human_share_at_5": 0.9166666666666666,
+    "weighted_kappa_quadratic": -0.022727272727272707,
+    "weighted_kappa_linear": -0.023622047244094446,
+    "weighted_kappa_reason": null,
+    "bootstrap_95ci_mad_clustered_by_response": [
+      0.0,
+      0.5666666666666667
+    ],
+    "bootstrap_95ci_exact_agreement_clustered_by_response": [
+      0.75,
+      1.0
+    ]
+  },
+  "by_criterion": {
+    "correctness": {
+      "n": 12,
+      "human_mean": 4.75,
+      "judge_mean": 5.0,
+      "mean_signed_judge_minus_human": 0.25,
+      "mean_absolute_difference": 0.25,
+      "exact_agreement": 0.8333333333333334,
+      "within_one_point": 0.9166666666666666,
+      "human_distribution": {
+        "3": 1,
+        "4": 1,
+        "5": 10
+      },
+      "judge_distribution": {
+        "5": 12
+      },
+      "judge_share_at_5": 1.0,
+      "human_share_at_5": 0.8333333333333334,
+      "weighted_kappa_quadratic": null,
+      "weighted_kappa_linear": null,
+      "weighted_kappa_reason": "undefined: one rater has zero variance"
+    },
+    "relevance": {
+      "n": 12,
+      "human_mean": 4.833333333333333,
+      "judge_mean": 5.0,
+      "mean_signed_judge_minus_human": 0.16666666666666666,
+      "mean_absolute_difference": 0.16666666666666666,
+      "exact_agreement": 0.9166666666666666,
+      "within_one_point": 0.9166666666666666,
+      "human_distribution": {
+        "3": 1,
+        "5": 11
+      },
+      "judge_distribution": {
+        "5": 12
+      },
+      "judge_share_at_5": 1.0,
+      "human_share_at_5": 0.9166666666666666,
+      "weighted_kappa_quadratic": null,
+      "weighted_kappa_linear": null,
+      "weighted_kappa_reason": "undefined: one rater has zero variance"
+    },
+    "completeness": {
+      "n": 12,
+      "human_mean": 4.833333333333333,
+      "judge_mean": 5.0,
+      "mean_signed_judge_minus_human": 0.16666666666666666,
+      "mean_absolute_difference": 0.16666666666666666,
+      "exact_agreement": 0.9166666666666666,
+      "within_one_point": 0.9166666666666666,
+      "human_distribution": {
+        "3": 1,
+        "5": 11
+      },
+      "judge_distribution": {
+        "5": 12
+      },
+      "judge_share_at_5": 1.0,
+      "human_share_at_5": 0.9166666666666666,
+      "weighted_kappa_quadratic": null,
+      "weighted_kappa_linear": null,
+      "weighted_kappa_reason": "undefined: one rater has zero variance"
+    },
+    "groundedness": {
+      "n": 12,
+      "human_mean": 4.666666666666667,
+      "judge_mean": 5.0,
+      "mean_signed_judge_minus_human": 0.3333333333333333,
+      "mean_absolute_difference": 0.3333333333333333,
+      "exact_agreement": 0.9166666666666666,
+      "within_one_point": 0.9166666666666666,
+      "human_distribution": {
+        "1": 1,
+        "5": 11
+      },
+      "judge_distribution": {
+        "5": 12
+      },
+      "judge_share_at_5": 1.0,
+      "human_share_at_5": 0.9166666666666666,
+      "weighted_kappa_quadratic": null,
+      "weighted_kappa_linear": null,
+      "weighted_kappa_reason": "undefined: one rater has zero variance"
+    },
+    "instruction_adherence": {
+      "n": 12,
+      "human_mean": 5.0,
+      "judge_mean": 4.833333333333333,
+      "mean_signed_judge_minus_human": -0.16666666666666666,
+      "mean_absolute_difference": 0.16666666666666666,
+      "exact_agreement": 0.9166666666666666,
+      "within_one_point": 0.9166666666666666,
+      "human_distribution": {
+        "5": 12
+      },
+      "judge_distribution": {
+        "3": 1,
+        "5": 11
+      },
+      "judge_share_at_5": 0.9166666666666666,
+      "human_share_at_5": 1.0,
+      "weighted_kappa_quadratic": null,
+      "weighted_kappa_linear": null,
+      "weighted_kappa_reason": "undefined: one rater has zero variance"
+    }
+  },
+  "by_model": {
+    "anthropic": {
+      "n": 30,
+      "human_mean": 4.666666666666667,
+      "judge_mean": 4.933333333333334,
+      "mean_signed_judge_minus_human": 0.26666666666666666,
+      "mean_absolute_difference": 0.4,
+      "exact_agreement": 0.8333333333333334,
+      "within_one_point": 0.8333333333333334,
+      "human_distribution": {
+        "1": 1,
+        "3": 3,
+        "5": 26
+      },
+      "judge_distribution": {
+        "3": 1,
+        "5": 29
+      },
+      "judge_share_at_5": 0.9666666666666667,
+      "human_share_at_5": 0.8666666666666667,
+      "weighted_kappa_quadratic": -0.04347826086956519,
+      "weighted_kappa_linear": -0.04651162790697683,
+      "weighted_kappa_reason": null
+    },
+    "openai": {
+      "n": 30,
+      "human_mean": 4.966666666666667,
+      "judge_mean": 5.0,
+      "mean_signed_judge_minus_human": 0.03333333333333333,
+      "mean_absolute_difference": 0.03333333333333333,
+      "exact_agreement": 0.9666666666666667,
+      "within_one_point": 1.0,
+      "human_distribution": {
+        "4": 1,
+        "5": 29
+      },
+      "judge_distribution": {
+        "5": 30
+      },
+      "judge_share_at_5": 1.0,
+      "human_share_at_5": 0.9666666666666667,
+      "weighted_kappa_quadratic": null,
+      "weighted_kappa_linear": null,
+      "weighted_kappa_reason": "undefined: one rater has zero variance"
+    }
+  },
+  "label_agreement": {
+    "human_label_distribution": {
+      "pass": 12
+    },
+    "cohen_kappa": null,
+    "reason": "not applicable: the rubric judge emits no pass/fail label; the human label has zero variance"
+  },
+  "leniency": {
+    "judge_mean_minus_human_mean": 0.15000000000000036,
+    "judge_share_at_5": 0.9833333333333333,
+    "human_share_at_5": 0.9166666666666666,
+    "note": "Judge scores are near the ceiling; a low-variance judge cannot discriminate quality."
+  },
+  "disagreement_count_ge2": 5,
+  "disagreement_cases": [
+    {
+      "model": "anthropic",
+      "case_id": "json-008",
+      "criterion": "instruction_adherence",
+      "human": 5,
+      "judge": 3
+    },
+    {
+      "model": "anthropic",
+      "case_id": "logic-008",
+      "criterion": "correctness",
+      "human": 3,
+      "judge": 5
+    },
+    {
+      "model": "anthropic",
+      "case_id": "logic-008",
+      "criterion": "relevance",
+      "human": 3,
+      "judge": 5
+    },
+    {
+      "model": "anthropic",
+      "case_id": "logic-008",
+      "criterion": "completeness",
+      "human": 3,
+      "judge": 5
+    },
+    {
+      "model": "anthropic",
+      "case_id": "logic-008",
+      "criterion": "groundedness",
+      "human": 1,
+      "judge": 5
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: uv sync --frozen
+      - name: Lint
+        run: |
+          uv run ruff check src tests scripts
+          uv run ruff format --check src tests scripts
+      - name: Test (no network or API keys required)
+        env:
+          LLM_EVAL_ENABLE_LIVE: "false"
+        run: uv run pytest -q
+      - name: Demo smoke test
+        run: uv run llm-eval demo --split heldout > /dev/null

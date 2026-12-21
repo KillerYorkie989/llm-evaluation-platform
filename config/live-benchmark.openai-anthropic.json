@@ -1,0 +1,67 @@
+{
+  "_comment": "Project 1 live benchmark. NOT APPROVED FOR EXECUTION. Requires explicit approval, provider keys in .env, and LLM_EVAL_ENABLE_LIVE=true set in the shell. Model availability on the accounts is unverified. Max 78 requests includes smoke tests.",
+  "name": "P1 live held-out benchmark: openai vs anthropic",
+  "dataset_id": "original-heldout",
+  "split": "heldout",
+  "dataset_version": "1.0.0",
+  "system_prompt": "You are answering an evaluation question. Give the final answer directly and concisely. Follow any output format the user requests exactly.",
+  "concurrency": 2,
+  "timeout_s": 60,
+  "max_retries": 0,
+  "max_output_tokens": 512,
+  "max_requests": 78,
+  "max_estimated_cost_usd": 1.0,
+  "max_provider_cost_usd": 0.5,
+  "budget_group": "p1-openai-anthropic-2026-12",
+  "models": [
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "mode": "live",
+      "label": "openai",
+      "input_price_per_mtok": 0.1,
+      "output_price_per_mtok": 0.5,
+      "reasoning_effort": "low"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "mode": "live",
+      "label": "anthropic",
+      "input_price_per_mtok": 0.1,
+      "output_price_per_mtok": 0.5
+    }
+  ],
+  "judge": {
+    "judge_kind": "llm",
+    "judge_models": [
+      {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "mode": "live",
+        "label": "judge-openai",
+        "input_price_per_mtok": 0.1,
+        "output_price_per_mtok": 0.5,
+        "reasoning_effort": "low"
+      },
+      {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "mode": "live",
+        "label": "judge-anthropic",
+        "input_price_per_mtok": 0.1,
+        "output_price_per_mtok": 0.5
+      }
+    ],
+    "rubric": true,
+    "pairwise": [
+      {
+        "a": "openai",
+        "b": "anthropic"
+      }
+    ],
+    "sample_cases": 6,
+    "rubric_max_output_tokens": 1024,
+    "pairwise_max_output_tokens": 256
+  }
+}

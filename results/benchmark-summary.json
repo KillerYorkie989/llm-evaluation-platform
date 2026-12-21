@@ -1,0 +1,271 @@
+{
+  "note": "Historical snapshot taken before human review. Human review is complete (12 of 12) and its results are in docs/research-report.md. The human_review fields below are the pre-review snapshot and are preserved unchanged.",
+  "experiment_id": "ac655020-19b3-409e-9429-2585f129d76d",
+  "status": "completed",
+  "budget_group": "p1-openai-anthropic-2026-12",
+  "budget": {
+    "group": "p1-openai-anthropic-2026-12",
+    "limits": {
+      "max_requests": 78,
+      "max_estimated_cost_usd": 1.0,
+      "max_estimated_cost_per_provider_usd": 0.5
+    },
+    "by_kind": {
+      "generation": {
+        "anthropic": {
+          "requests": 27,
+          "estimated_cost_usd": 0.0006442
+        },
+        "openai": {
+          "requests": 27,
+          "estimated_cost_usd": 0.0004219
+        }
+      },
+      "judge": {
+        "anthropic": {
+          "requests": 6,
+          "estimated_cost_usd": 0.0013553
+        },
+        "openai": {
+          "requests": 6,
+          "estimated_cost_usd": 0.0007341
+        }
+      },
+      "pairwise": {
+        "anthropic": {
+          "requests": 6,
+          "estimated_cost_usd": 0.000327
+        },
+        "openai": {
+          "requests": 6,
+          "estimated_cost_usd": 0.0002263
+        }
+      }
+    },
+    "by_provider_cost_usd": {
+      "anthropic": 0.0023265,
+      "openai": 0.0013823
+    },
+    "total_requests": 78,
+    "total_estimated_cost_usd": 0.0037088,
+    "refused_requests": 0
+  },
+  "models": {
+    "anthropic": {
+      "model_identifier": "claude-haiku-5-5",
+      "returned_identifier": [
+        "claude-haiku-5-5"
+      ],
+      "cases": 26,
+      "ok": 26,
+      "failed_or_missing": 0,
+      "accuracy_conservative": 0.6538461538461539,
+      "ci_conservative": [
+        0.46220571188810816,
+        0.8058776967705947
+      ],
+      "accuracy_scored_only": 0.6538461538461539,
+      "ci_scored_only": [
+        0.46220571188810816,
+        0.8058776967705947
+      ],
+      "correct_conservative": 17,
+      "by_category": {
+        "factual_qa": 0.2,
+        "grounded_qa": 0.6666666666666666,
+        "instruction_following": 0.6666666666666666,
+        "logical_reasoning": 0.4,
+        "mathematical_reasoning": 1.0,
+        "structured_json": 1.0
+      },
+      "latency_ms": {
+        "n": 26,
+        "mean": 587.283,
+        "median": 551.1965,
+        "sd": 210.12208288573572
+      },
+      "input_tokens": {
+        "n": 26,
+        "mean": 83.84615384615384,
+        "median": 79.0,
+        "sd": 21.739719055576238
+      },
+      "output_tokens": {
+        "n": 26,
+        "mean": 30.384615384615383,
+        "median": 26.5,
+        "sd": 28.880549749721762
+      },
+      "generation_cost_usd": 0.000613,
+      "cost_per_response_usd": 2.358e-05,
+      "cost_per_correct_usd": 3.606e-05
+    },
+    "openai": {
+      "model_identifier": "gpt-6-luna",
+      "returned_identifier": [
+        "gpt-6-luna"
+      ],
+      "cases": 26,
+      "ok": 26,
+      "failed_or_missing": 0,
+      "accuracy_conservative": 0.8461538461538461,
+      "ci_conservative": [
+        0.6646880067178652,
+        0.9384996627642165
+      ],
+      "accuracy_scored_only": 0.8461538461538461,
+      "ci_scored_only": [
+        0.6646880067178652,
+        0.9384996627642165
+      ],
+      "correct_conservative": 22,
+      "by_category": {
+        "factual_qa": 0.8,
+        "grounded_qa": 1.0,
+        "instruction_following": 1.0,
+        "logical_reasoning": 0.4,
+        "mathematical_reasoning": 1.0,
+        "structured_json": 1.0
+      },
+      "latency_ms": {
+        "n": 26,
+        "mean": 1237.5446153846153,
+        "median": 1120.4005,
+        "sd": 443.3640989228674
+      },
+      "input_tokens": {
+        "n": 26,
+        "mean": 60.76923076923077,
+        "median": 57.5,
+        "sd": 14.55556990930329
+      },
+      "output_tokens": {
+        "n": 26,
+        "mean": 18.846153846153847,
+        "median": 11.5,
+        "sd": 20.543986580393412
+      },
+      "generation_cost_usd": 0.000403,
+      "cost_per_response_usd": 1.55e-05,
+      "cost_per_correct_usd": 1.832e-05
+    }
+  },
+  "comparisons": [
+    {
+      "pair": [
+        "anthropic",
+        "openai"
+      ],
+      "n_paired": 26,
+      "accuracy_difference_a_minus_b": -0.1923076923076923,
+      "mcnemar_p": 0.0625,
+      "mcnemar_discordant": [
+        0,
+        5
+      ],
+      "p_holm": 0.0625,
+      "bootstrap_ci_95": [
+        -0.2842586979583884,
+        -0.01937536148062465
+      ],
+      "cohen_h": -0.4519154559211256,
+      "cohen_d_paired": -0.3991787885768647,
+      "conclusion": "Not statistically significant. The observed difference exceeds the margin, but the sample is too small to rule out chance."
+    }
+  ],
+  "judge": {
+    "rubric_items_expected": 12,
+    "rubric_items_scored": 12,
+    "status_counts": {},
+    "score_distributions": {
+      "llm-rubric:judge-openai:completeness": {
+        "5": 6
+      },
+      "llm-rubric:judge-openai:correctness": {
+        "5": 6
+      },
+      "llm-rubric:judge-openai:groundedness": {
+        "5": 6
+      },
+      "llm-rubric:judge-openai:instruction_adherence": {
+        "3": 1,
+        "5": 5
+      },
+      "llm-rubric:judge-openai:relevance": {
+        "5": 6
+      },
+      "llm-rubric:judge-anthropic:completeness": {
+        "5": 6
+      },
+      "llm-rubric:judge-anthropic:correctness": {
+        "5": 6
+      },
+      "llm-rubric:judge-anthropic:groundedness": {
+        "5": 6
+      },
+      "llm-rubric:judge-anthropic:instruction_adherence": {
+        "5": 6
+      },
+      "llm-rubric:judge-anthropic:relevance": {
+        "5": 6
+      }
+    },
+    "judge_human_agreement": {
+      "completeness": {
+        "n": 0,
+        "percent_agreement": null,
+        "kappa": null,
+        "mean_abs_diff": null
+      },
+      "correctness": {
+        "n": 0,
+        "percent_agreement": null,
+        "kappa": null,
+        "mean_abs_diff": null
+      },
+      "groundedness": {
+        "n": 0,
+        "percent_agreement": null,
+        "kappa": null,
+        "mean_abs_diff": null
+      },
+      "instruction_adherence": {
+        "n": 0,
+        "percent_agreement": null,
+        "kappa": null,
+        "mean_abs_diff": null
+      },
+      "relevance": {
+        "n": 0,
+        "percent_agreement": null,
+        "kappa": null,
+        "mean_abs_diff": null
+      },
+      "_label_correctness": {
+        "n": 0,
+        "percent_agreement": null,
+        "kappa": null
+      },
+      "_threshold": 4
+    }
+  },
+  "pairwise": {
+    "verdicts": {
+      "tie": 5,
+      "openai": 1
+    },
+    "position_consistency_rate": 0.8333333333333334,
+    "order_consistent": 5,
+    "order_inconsistent": 1,
+    "refused_or_invalid": 0
+  },
+  "human_review": {
+    "queued": 12,
+    "queue_matches_rubric_judged": true,
+    "completed": 0
+  },
+  "warnings": [
+    "anthropic: small sample (n=26); CIs are wide.",
+    "openai: small sample (n=26); CIs are wide."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "app": "public_app.py",
+  "url": "http://localhost:8611",
+  "env_has_provider_keys": false,
+  "external_requests_blocked": [],
+  "sections": {
+    "overview": {
+      "exceptions": 0,
+      "heading_visible": true,
+      "required_text_missing": []
+    },
+    "historical": {
+      "exceptions": 0,
+      "heading_visible": true,
+      "required_text_missing": []
+    },
+    "human_agreement": {
+      "exceptions": 0,
+      "heading_visible": true,
+      "required_text_missing": []
+    },
+    "mock_demo": {
+      "exceptions": 0,
+      "heading_visible": true,
+      "required_text_missing": [],
+      "exceptions_after_run": 0
+    },
+    "method": {
+      "exceptions": 0,
+      "heading_visible": true,
+      "required_text_missing": []
+    }
+  },
+  "errors": [],
+  "historical_shows_expected_values": {
+    "0.654_claude_accuracy": true,
+    "0.846_gpt_accuracy": true,
+    "mcnemar_p_0.0625": true
+  },
+  "mock_demo_completed": true,
+  "passed": true
+}

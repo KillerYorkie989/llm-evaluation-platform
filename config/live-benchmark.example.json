@@ -1,0 +1,67 @@
+{
+  "_comment": "TEMPLATE. Not runnable until prices and model IDs are confirmed and the run is approved. The P1 values are in config/live-benchmark.openai-anthropic.json.",
+  "name": "Live benchmark template (replace placeholders before any run)",
+  "dataset_id": "original-heldout",
+  "split": "heldout",
+  "dataset_version": "1.0.0",
+  "system_prompt": "You are answering an evaluation question. Give the final answer directly and concisely. Follow any output format the user requests exactly.",
+  "concurrency": 2,
+  "timeout_s": 60,
+  "max_retries": 0,
+  "max_output_tokens": 512,
+  "max_requests": 78,
+  "max_estimated_cost_usd": 1.0,
+  "max_provider_cost_usd": 0.5,
+  "budget_group": "p1-openai-anthropic-2026-12",
+  "models": [
+    {
+      "provider": "openai",
+      "model": "REPLACE_MODEL_ID",
+      "mode": "live",
+      "label": "openai",
+      "input_price_per_mtok": null,
+      "output_price_per_mtok": null,
+      "reasoning_effort": "low"
+    },
+    {
+      "provider": "anthropic",
+      "model": "REPLACE_MODEL_ID",
+      "mode": "live",
+      "label": "anthropic",
+      "input_price_per_mtok": null,
+      "output_price_per_mtok": null
+    }
+  ],
+  "judge": {
+    "judge_kind": "llm",
+    "judge_models": [
+      {
+        "provider": "openai",
+        "model": "REPLACE_MODEL_ID",
+        "mode": "live",
+        "label": "judge-openai",
+        "input_price_per_mtok": null,
+        "output_price_per_mtok": null,
+        "reasoning_effort": "low"
+      },
+      {
+        "provider": "anthropic",
+        "model": "REPLACE_MODEL_ID",
+        "mode": "live",
+        "label": "judge-anthropic",
+        "input_price_per_mtok": null,
+        "output_price_per_mtok": null
+      }
+    ],
+    "rubric": true,
+    "pairwise": [
+      {
+        "a": "openai",
+        "b": "anthropic"
+      }
+    ],
+    "sample_cases": 6,
+    "rubric_max_output_tokens": 1024,
+    "pairwise_max_output_tokens": 256
+  }
+}
